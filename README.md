@@ -2,7 +2,7 @@
 **Aspiring Android Penetration Tester · Cybersecurity Enthusiast · CS Student**  
 Karachi, Pakistan[cite: p13n-ltm]  
 
-[GitHub](https://github.com/man-mohanlal) · [LinkedIn](#) · [Email](#)
+[GitHub](https://github.com/man-mohanlal) · [LinkedIn](www.linkedin.com/in/man-mohan-jeewani-a70b20397) 
 
 ---
 
