@@ -5,7 +5,7 @@
 **Aspiring Web Penetration Tester · Cybersecurity Enthusiast · CS Student**  
 *Karachi, Pakistan*
 
-[GitHub](https://github.com/man-mohanlal) · [LinkedIn](www.linkedin.com/in/man-mohan-jeewani-a70b20397)
+[GitHub](https://github.com/man-mohanlal) · [LinkedIn](https://www.linkedin.com/in/man-mohan-jeewani-a70b20397/)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=man-mohanlal&color=0891b2&style=flat-square)
 
