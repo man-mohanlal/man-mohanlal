@@ -1,5 +1,5 @@
 # Man Mohan Lal
-**Aspiring Android Penetration Tester · Cybersecurity Enthusiast · CS Student**  
+**Aspiring Web Penetration Tester · Cybersecurity Enthusiast · CS Student**  
 Karachi, Pakistan[cite: p13n-ltm]  
 
 [GitHub](https://github.com/man-mohanlal) · [LinkedIn](www.linkedin.com/in/man-mohan-jeewani-a70b20397) 
