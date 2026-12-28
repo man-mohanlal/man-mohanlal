@@ -3,7 +3,7 @@
 <!-- Replace this URL with a custom Canva/banner image uploaded to your repo -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:0891b2&height=160&section=header&text=MAN%20MOHAN%20LAL&fontSize=42&fontColor=ffffff&desc=CYBERSECURITY%20%7C%20NETWORKING%20%7C%20ANDROID%20PENTESTING&descAlignY=68&descSize=16" width="100%" />
 
-**Aspiring Android Penetration Tester · Cybersecurity Enthusiast · CS Student**  
+**Aspiring Web Penetration Tester · Cybersecurity Enthusiast · CS Student**  
 *Karachi, Pakistan*
 
 [GitHub](https://github.com/man-mohanlal) · [LinkedIn](#) · [Email](#)
@@ -14,7 +14,7 @@
 
 ---
 **Aspiring Web Penetration Tester · Cybersecurity Enthusiast · CS Student**  
-Karachi, Pakistan[cite: p13n-ltm]  
+Karachi, Pakistan  
 
 [GitHub](https://github.com/man-mohanlal) · [LinkedIn](www.linkedin.com/in/man-mohan-jeewani-a70b20397) 
 
