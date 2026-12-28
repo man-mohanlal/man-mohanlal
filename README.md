@@ -47,15 +47,6 @@ Focused on network traffic analysis and endpoint security monitoring.
 - Built a Python raw-socket network packet sniffer for inspecting network traffic.
 - Developed a buffered keystroke monitoring simulation using `pynput` to understand endpoint logging behavior.
 
-### Class Representative & Science Society Member — SMIU
-*Sindh Madressatul Islam University, Karachi*  
-- Serving as Class Representative for Section Bs-Cs-6A, coordinating between faculty and peers.
-- Active member of the Science Society and volunteer at the **4th Global Research Congress (GRC) 2026**.
-
-### Chat-Based Customer Support Agent (Air Duct Cleaning Service)
-*6+ Months Experience*  
-- Managed multi-client inquiries and resolved technical escalations efficiently through live chat.
-
 ---
 
 ## Flagship Projects
@@ -63,6 +54,7 @@ Focused on network traffic analysis and endpoint security monitoring.
 ### 01. Mediroza General Hospital — Black-Box Penetration Test
 **5-Day Simulated Engagement & Remediation Report**  
 [Repository →](https://github.com/man-mohanlal/NETWORKWALKS-B084-WK4-BLACK-BOX-PENETRATION)
+
 `Nmap` `ffuf` `WhatWeb` `Hashcat`  
 Conducted a comprehensive black-box penetration test against a simulated hospital environment, identifying critical vulnerabilities including **SQL injection authentication bypass**, **exposed database backups**, and **PDF password hash cracking**. Documented findings with proof-of-concept steps and structured remediation guidance.
 
@@ -70,16 +62,6 @@ Conducted a comprehensive black-box penetration test against a simulated hospita
 **Network Traffic Analysis & Monitoring Tools**  
 `Python` `Raw Sockets` `pynput`  
 Developed custom scripts during the Arch Technologies internship to capture and inspect raw network packets, alongside a buffered keystroke monitoring simulation for studying endpoint security mechanics.
-
-### 03. Compiler Construction Pipeline
-**Expression Converter, Lexer, Parser & Interpreter**  
-`Compiler Design` `AST` `RPN`  
-Built a complete academic compiler pipeline featuring an infix-to-postfix (Reverse Polish Notation) expression converter, lexical analyzer, parser with Abstract Syntax Tree (AST) generation, semantic analyzer, and interpreter.
-
-### 04. Personal Expense Management System
-**Budgeting & Financial Tracking Application**  
-`Software Development` `Database`  
-Designed and implemented a system to track daily expenses, manage budgets, and analyze personal spending patterns.
 
 ---
 
@@ -96,7 +78,7 @@ Designed and implemented a system to track daily expenses, manage budgets, and a
 ---
 
 ## Education & Continuous Learning
-- **B.S. in Computer Science (BSCS)** — Sindh Madressatul Islam University (SMIU), Karachi *(Expected, 6th Semester | 3.34 CGPA)*
+- **B.S. in Computer Science (BSCS)** — Sindh Madressatul Islam University (SMIU), Karachi *(Final Year Student)*
 - **Intermediate (Pre-Engineering / A Grade)** — Govt. Boys Higher Secondary School, Kandiari *(2020 – 2022)*
 - **The Cybersecurity Landscape** — Cisco Networking Academy *(Enrolled Oct 2026)*
 - **HackTheWeb CTF 2026** — Participant *(Dec 2026)*
