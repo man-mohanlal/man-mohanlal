@@ -62,6 +62,7 @@ Focused on network traffic analysis and endpoint security monitoring.
 
 ### 01. Mediroza General Hospital — Black-Box Penetration Test
 **5-Day Simulated Engagement & Remediation Report**  
+[Repository →](https://github.com/man-mohanlal/NETWORKWALKS-B084-WK4-BLACK-BOX-PENETRATION)
 `Nmap` `ffuf` `WhatWeb` `Hashcat`  
 Conducted a comprehensive black-box penetration test against a simulated hospital environment, identifying critical vulnerabilities including **SQL injection authentication bypass**, **exposed database backups**, and **PDF password hash cracking**. Documented findings with proof-of-concept steps and structured remediation guidance.
 
